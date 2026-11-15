@@ -80,7 +80,7 @@ That is the useful trick here: **the object axes turn, but the object geometry s
 
 Created by **Aisjam** for a practical Unity project workflow.
 
-- YouTube: [@Aisjam](https://www.youtube.com/@Aisjam)
+- YouTube: [[@Aisjam3D](https://www.youtube.com/@Aisjam3D)]
 - Website: [aisjam.com.au](https://aisjam.com.au)
 
 ## Version
