@@ -74,7 +74,7 @@ That is the useful trick here: **the object axes turn, but the object geometry s
 
 ## Files
 
-- [`align_origin_axes_to_cursor.py`](align_origin_axes_to_cursor.py) — single-file Blender add-on.
+- [`align_origin_to_target.py`](align_origin_to_target.py) — single-file Blender add-on.
 
 ## Author
 
