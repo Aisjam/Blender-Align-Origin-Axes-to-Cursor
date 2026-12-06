@@ -1,5 +1,7 @@
 # Align Origin Axes to Cursor — Blender Add-on
 
+[← Back to Aisjam's Blender Tools](https://github.com/Aisjam/Blender)
+
 A small Blender add-on for pointing the **local axis of multiple mesh objects toward the 3D Cursor**, individually, **without moving their visible geometry**.
 
 I built this for a fairly specific edge case in a Unity project. I needed to move multiple objects **to and from a particular point**, but each object had its own position and direction. I didn't want to manually align every object, and I was feeling too lazy to write the vector-direction movement logic in Unity. So I made a Blender tool to set up the local axes in one go instead.
@@ -80,10 +82,22 @@ That is the useful trick here: **the object axes turn, but the object geometry s
 
 Created by **Aisjam** for a practical Unity project workflow.
 
-- YouTube: [[@Aisjam3D](https://www.youtube.com/@Aisjam3D)]
-- Website: [aisjam.com.au](https://aisjam.com.au)
 
 ## Version
 
 **1.0.0** — original add-on script.
 
+---
+
+## Support & Connect
+
+If you find this tool useful, consider giving the repository a ⭐ on GitHub. It helps others discover the project and supports the continued development of free creative tools.
+
+- [Website](https://aisjam.com.au/)
+- [GitHub](https://github.com/Aisjam)
+- [YouTube — Aisjam](https://www.youtube.com/@Aisjam)
+- [YouTube — Aisjam 3D](https://www.youtube.com/@aisjam3D)
+- [YouTube — Aisjam Immersive](https://www.youtube.com/@AisjamImmersive)
+- [Explore more Blender tools](https://github.com/Aisjam/Blender)
+
+Created by [Aisjam](https://aisjam.com.au/)
